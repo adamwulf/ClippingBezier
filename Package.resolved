@@ -5,8 +5,8 @@
         "package": "PerformanceBezier",
         "repositoryURL": "https://github.com/adamwulf/PerformanceBezier.git",
         "state": {
-          "branch": "main",
-          "revision": "618416905978cb33ad124f67c32b65fb7d00f774",
+          "branch": null,
+          "revision": "cfc995258baffc66575f18d5b12e99d599393622",
           "version": null
         }
       }
