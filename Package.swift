@@ -13,7 +13,7 @@ let package = Package(
     ],
     dependencies: [
         // Dependencies declare other packages that this package depends on.
-        .package(url: "https://github.com/adamwulf/PerformanceBezier.git", .revision("cfc995258baffc66575f18d5b12e99d599393622")),
+        .package(url: "https://github.com/adamwulf/PerformanceBezier.git", .branch("main")),
     ],
     targets: [
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
